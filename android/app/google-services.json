@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779323152835",
+    "project_id": "quotiverse-6d510",
+    "storage_bucket": "quotiverse-6d510.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779323152835:android:b7cdea499a8b6f3492c576",
+        "android_client_info": {
+          "package_name": "com.omamaramzan.quoteapp.quotiverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-9FvJaxU-BduUnSK0M1MvpYkUo2fcgVQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
